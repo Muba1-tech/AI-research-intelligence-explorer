@@ -1,0 +1,9 @@
+streamlit
+feedparser
+fpdf
+faiss-cpu
+requests
+torch>=2.0.0,<2.2.0
+transformers>=4.30.0,<4.45.0
+sentence-transformers>=2.2.0
+numpy>=1.17,<2
